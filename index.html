@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Importante para una vista responsive en móviles -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flores y Cielo Mejorado</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="day-sky">
+    <!-- Sol -->
+    <div class="sun"></div>
+
+    <!-- Contenedor de nubes -->
+    <div class="clouds-container" id="clouds-container"></div>
+
+    <!-- Campo de flores -->
+    <div class="flower-field" id="flower-field"></div>
+
+    <!-- Tarjeta dorada (video + texto) -->
+    <div class="golden-card">
+
+      <audio id="video" controls>
+        <source src="music.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+      </audio>
+
+      <div class="card-text">
+        <p id="texto">
+          Hola preciosa, tengo algo que decirte.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tu script principal -->
+  <script src="script.js"></script>
+</body>
+
+</html>
